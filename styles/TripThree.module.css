@@ -1,9 +1,10 @@
 .main_top_background {
-  background: url(../public/images/trip/trip_background.png);
+  background-image: url("/images/trip/trip_background.png");
   background-size: cover;
+  background-position: center;
   background-repeat: no-repeat;
   position: relative;
-  height: 110vh;
+  min-height: 110vh;
   width: 100%;
 }
 
@@ -387,7 +388,7 @@
             rgba(0, 55, 95, 0.22),
             rgba(0, 35, 65, 0.22)
         ),
-        url("/images/tripDetails/Background.jpg");
+        url("/images/tripDetails/background.jpg");
 
     background-size: cover;
     background-position: center center;
