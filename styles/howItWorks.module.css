@@ -1,0 +1,293 @@
+
+.worksSection {
+    padding: 75px 0 85px;
+    background: linear-gradient(180deg, #ffffff 0%, #f2f7ff 100%);
+    overflow: hidden;
+}
+
+.sectionHeading {
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto 55px;
+    padding: 0 15px;
+}
+
+.headingLabel {
+    display: inline-block;
+    padding: 7px 16px;
+    border-radius: 30px;
+    background: #e6f1ff;
+    color: #0756c9;
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+.sectionHeading h1 {
+    margin: 17px 0 12px;
+    color: #172b46;
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(34px, 4vw, 48px);
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.sectionHeading h1 span {
+    color: #0878e8;
+}
+
+.sectionHeading p {
+    margin: 0;
+    color: #64758b;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.workRow {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 55px;
+    margin-bottom: 65px;
+}
+
+.workRow:last-child {
+    margin-bottom: 0;
+}
+
+.reverseRow {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+}
+
+.imageColumn,
+.textColumn {
+    min-width: 0;
+}
+
+.imageBox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 12px;
+    background: #ffffff;
+    border: 1px solid #e4edfa;
+    border-radius: 22px;
+    box-shadow: 0 12px 35px rgba(27, 65, 110, 0.10);
+    overflow: hidden;
+}
+
+.workImage {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 440px;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.phoneImageBox {
+    max-width: 410px;
+    margin: 0 auto;
+    padding: 18px;
+}
+
+.phoneImage {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 460px;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.textColumn {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 15px 0;
+}
+
+.stepNumber {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 55px;
+    width: 55px;
+    height: 55px;
+    border-radius: 17px;
+    background: linear-gradient(135deg, #168bff, #0756c9);
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    box-shadow: 0 7px 18px rgba(7, 86, 201, 0.20);
+}
+
+.workText {
+    min-width: 0;
+}
+
+.stepLabel {
+    display: inline-block;
+    margin: 4px 0 13px;
+    color: #0878e8;
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.workText h2 {
+    margin: 0 0 17px;
+    color: #172b46;
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(25px, 2.7vw, 36px);
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.workText h2 span {
+    color: #0878e8;
+}
+
+.workText p {
+    max-width: 410px;
+    margin: 0;
+    color: #64758b;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+    .worksSection {
+        padding: 60px 0 65px;
+    }
+
+    .sectionHeading {
+        margin-bottom: 40px;
+    }
+
+    .workRow,
+    .reverseRow {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 28px;
+        margin-bottom: 50px;
+    }
+
+    .textColumn {
+        gap: 14px;
+    }
+
+    .stepNumber {
+        flex-basis: 45px;
+        width: 45px;
+        height: 45px;
+        border-radius: 14px;
+        font-size: 15px;
+    }
+
+    .workText h2 {
+        font-size: 26px;
+    }
+
+    .workText p {
+        font-size: 14px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .worksSection {
+        padding: 45px 0 55px;
+    }
+
+    .sectionHeading {
+        margin-bottom: 35px;
+    }
+
+    .sectionHeading h1 {
+        font-size: 32px;
+    }
+
+    .sectionHeading p {
+        font-size: 14px;
+    }
+
+    .workRow,
+    .reverseRow {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 22px;
+        margin-bottom: 48px;
+    }
+
+    .reverseRow .textColumn {
+        order: 2;
+    }
+
+    .reverseRow .imageColumn {
+        order: 1;
+    }
+
+    .imageBox {
+        padding: 8px;
+        border-radius: 17px;
+    }
+
+    .workImage {
+        max-height: none;
+        border-radius: 10px;
+    }
+
+    .phoneImageBox {
+        max-width: 330px;
+        padding: 12px;
+    }
+
+    .phoneImage {
+        max-height: 430px;
+    }
+
+    .textColumn {
+        gap: 15px;
+        padding: 0 5px;
+    }
+
+    .stepNumber {
+        flex-basis: 43px;
+        width: 43px;
+        height: 43px;
+        font-size: 14px;
+    }
+
+    .workText h2 {
+        font-size: 26px;
+        margin-bottom: 12px;
+    }
+
+    .workText p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+}
+
+@media (max-width: 400px) {
+    .sectionHeading h1 {
+        font-size: 29px;
+    }
+
+    .workText h2 {
+        font-size: 23px;
+    }
+
+    .stepLabel {
+        font-size: 10px;
+    }
+}
+

@@ -1,0 +1,287 @@
+.page {
+    min-height: 100vh;
+    background: #f4f8fc;
+    padding: 105px 30px 60px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header {
+    max-width: 1150px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.smallTitle {
+    margin: 0 0 8px;
+    color: #1695a8;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.header h1 {
+    margin: 0;
+    color: #17355c;
+    font-size: 42px;
+    font-weight: 700;
+}
+
+.subtitle {
+    margin: 8px 0 0;
+    color: #6a7c91;
+    font-size: 16px;
+}
+
+.tripGrid {
+    max-width: 1150px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.tripCard {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 8px 28px rgba(35, 70, 105, 0.10);
+    border: 1px solid #e1ebf4;
+    transition: 0.25s ease;
+}
+
+.tripCard:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 35px rgba(35, 70, 105, 0.15);
+}
+
+.cardTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.destinationLabel {
+    margin: 0 0 5px;
+    color: #3789e8;
+}
+
+.cardTop h2 {
+    margin: 0;
+    color: #17355c;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+
+   .tripIcon {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: #e5ebf3;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 24px;
+    line-height: 1;
+    flex-shrink: 0;
+    text-align: center;
+}
+
+
+.divider {
+    height: 1px;
+    background: #e5edf5;
+    margin: 22px 0;
+}
+
+.detailsGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 15px;
+}
+
+.detailItem {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.detailItem > span {
+    font-size: 20px;
+}
+
+.detailItem small,
+.traveller small {
+    display: block;
+    color: #7b8ca0;
+    font-size: 12px;
+    margin-bottom: 3px;
+}
+
+.detailItem p,
+.traveller p {
+    margin: 0;
+    color: #263f5e;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.traveller {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid #e8eef4;
+}
+
+.traveller > span {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #edf4fb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.viewButton {
+    width: 100%;
+    border: none;
+    border-radius: 30px;
+    margin-top: 22px;
+    padding: 12px 20px;
+    background: #173f6b;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    transition: 0.2s ease;
+}
+
+.viewButton:hover {
+    background: #225886;
+    transform: translateY(-1px);
+}
+
+.viewButton span {
+    font-size: 20px;
+}
+
+.emptyBox {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 50px 30px;
+    background: #ffffff;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 28px rgba(35, 70, 105, 0.08);
+}
+
+.emptyIcon {
+    font-size: 50px;
+    margin-bottom: 12px;
+}
+
+.emptyBox h3 {
+    color: #17355c;
+    margin-bottom: 8px;
+}
+
+.emptyBox p {
+    color: #718196;
+    margin: 0;
+}
+
+.loading {
+    max-width: 700px;
+    margin: 50px auto;
+    text-align: center;
+    color: #17355c;
+}
+
+.loading p {
+    color: #718196;
+}
+
+.errorBox {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 18px;
+    background: #fff0f0;
+    color: #b42318;
+    border: 1px solid #f1c4c4;
+    border-radius: 12px;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .page {
+        padding: 95px 18px 45px;
+    }
+
+    .header h1 {
+        font-size: 34px;
+    }
+
+    .tripGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .page {
+        padding: 90px 12px 40px;
+    }
+
+    .header h1 {
+        font-size: 30px;
+    }
+
+    .subtitle {
+        font-size: 14px;
+    }
+
+    .tripCard {
+        padding: 20px;
+        border-radius: 17px;
+    }
+
+    .cardTop h2 {
+        font-size: 21px;
+    }
+
+    .detailsGrid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+}
+
+.deleteButton {
+    width: 100%;
+    border: 1px solid #e4bcbc;
+    border-radius: 30px;
+    margin-top: 10px;
+    padding: 11px 20px;
+    background: #fff5f5;
+    color: #b42318;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.deleteButton:hover {
+    background: #ffe5e5;
+    border-color: #d99a9a;
+    transform: translateY(-1px);
+}

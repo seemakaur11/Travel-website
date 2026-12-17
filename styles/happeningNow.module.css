@@ -1,0 +1,290 @@
+
+.happeningSection {
+    padding: 65px 0 75px;
+    background: linear-gradient(180deg, #ffffff 0%, #f1f7ff 100%);
+    overflow: hidden;
+}
+
+.sectionHeading {
+    text-align: center;
+    margin: 0 auto 40px;
+    max-width: 800px;
+    padding: 0 15px;
+}
+
+.headingLabel {
+    display: inline-block;
+    padding: 7px 16px;
+    border-radius: 30px;
+    background: #e5f0ff;
+    color: #0756c9;
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.sectionHeading h1 {
+    margin: 15px 0 10px;
+    color: #142d4e;
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(32px, 4vw, 54px);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.sectionHeading h1 span {
+    color: #0878e8;
+}
+
+.sectionHeading p {
+    margin: 0;
+    color: #647995;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.tripsGrid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.8fr) minmax(0, 0.9fr);
+    gap: 28px;
+    align-items: stretch;
+}
+
+.featuredCard,
+.secondaryCard {
+    min-width: 0;
+    background: #ffffff;
+    border: 1px solid #e5edf8;
+    border-radius: 17px;
+    overflow: hidden;
+    box-shadow: 0 10px 28px rgba(24, 58, 96, 0.13);
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.featuredCard:hover,
+.secondaryCard:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 34px rgba(24, 58, 96, 0.17);
+}
+
+.featuredCard {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.65fr);
+}
+
+.featuredImage,
+.secondaryImage {
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+    background: #e7eff8;
+}
+
+.featuredImage {
+    min-height: 390px;
+}
+
+.tripImage {
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.45s ease;
+}
+
+.featuredCard:hover .tripImage,
+.secondaryCard:hover .tripImage {
+    transform: scale(1.04);
+}
+
+.featuredContent {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 35px 32px 25px;
+    min-width: 0;
+}
+
+.category {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 12px;
+    border-radius: 25px;
+    background: #eaf3ff;
+    color: #0756c9;
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+}
+
+.featuredContent h2,
+.secondaryContent h2 {
+    color: #183452;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.featuredContent h2 {
+    margin: 20px 0 12px;
+    font-size: clamp(21px, 2vw, 29px);
+}
+
+.featuredContent p,
+.secondaryContent p {
+    color: #64758b;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.featuredContent p {
+    margin: 0 0 25px;
+}
+
+.planLink {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    margin-top: auto;
+    padding-top: 13px;
+    border-top: 2px solid #dceaff;
+    color: #0878e8;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.planLink:hover {
+    color: #03449f;
+}
+
+.planLink img {
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.secondaryCard {
+    display: flex;
+    flex-direction: column;
+}
+
+.secondaryImage {
+    width: 100%;
+    height: 225px;
+    flex-shrink: 0;
+}
+
+.secondaryContent {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px 20px 20px;
+}
+
+.secondaryContent h2 {
+    margin: 13px 0 10px;
+    font-size: 20px;
+}
+
+.secondaryContent p {
+    margin: 0 0 22px;
+    font-size: 14px;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+    .happeningSection {
+        padding: 50px 0 60px;
+    }
+
+    .tripsGrid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .featuredImage {
+        min-height: 330px;
+    }
+
+    .secondaryCard {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+
+    .secondaryImage {
+        height: 100%;
+        min-height: 260px;
+    }
+
+    .featuredContent {
+        padding: 28px 24px 22px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 575px) {
+    .happeningSection {
+        padding: 40px 0 48px;
+    }
+
+    .sectionHeading {
+        margin-bottom: 27px;
+    }
+
+    .sectionHeading h1 {
+        font-size: 32px;
+    }
+
+    .sectionHeading p {
+        font-size: 14px;
+    }
+
+    .tripsGrid {
+        gap: 22px;
+    }
+
+    .featuredCard,
+    .secondaryCard {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .featuredImage {
+        min-height: 0;
+        height: 250px;
+    }
+
+    .secondaryImage {
+        height: 220px;
+        min-height: 0;
+    }
+
+    .featuredContent,
+    .secondaryContent {
+        padding: 21px 19px;
+    }
+
+    .featuredContent h2 {
+        margin-top: 15px;
+        font-size: 23px;
+    }
+
+    .secondaryContent h2 {
+        font-size: 19px;
+    }
+
+    .featuredContent p,
+    .secondaryContent p {
+        font-size: 14px;
+    }
+}
+

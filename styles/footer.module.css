@@ -1,0 +1,146 @@
+
+.footer {
+  background: #102c46;
+  color: #ffffff;
+  padding: 65px 0 0;
+  margin-top: 60px;
+}
+
+.brand {
+  max-width: 330px;
+}
+
+.logoLink {
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.logo {
+  object-fit: contain;
+  max-width: 100%;
+  height: auto;
+}
+
+.tagline {
+  color: #c5d2df;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-top: 8px;
+  max-width: 300px;
+}
+
+.heading {
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 22px;
+  position: relative;
+}
+
+.heading::after {
+  content: "";
+  display: block;
+  width: 35px;
+  height: 3px;
+  background: #38b6c8;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+.links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.links li {
+  margin-bottom: 13px;
+}
+
+.links a {
+  color: #c5d2df;
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.links a:hover {
+  color: #38b6c8;
+  padding-left: 5px;
+}
+
+.socialText {
+  color: #c5d2df;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 18px;
+  max-width: 300px;
+}
+
+.socials {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.socialLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  background: #ffffff;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.socialLink:hover {
+  transform: translateY(-5px);
+  background: #38b6c8;
+}
+
+.socialLink img {
+  object-fit: contain;
+}
+
+.bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  margin-top: 45px;
+  padding: 22px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.bottom p {
+  color: #c5d2df;
+  font-size: 13px;
+  margin: 0;
+}
+
+.bottomTagline {
+  text-align: right;
+}
+
+@media (max-width: 767px) {
+  .footer {
+    padding-top: 45px;
+    margin-top: 40px;
+  }
+
+  .heading {
+    margin-bottom: 17px;
+  }
+
+  .bottom {
+    margin-top: 30px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .bottomTagline {
+    text-align: center;
+  }
+}

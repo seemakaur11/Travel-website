@@ -1,0 +1,261 @@
+
+.page {
+    min-height: 100vh;
+    background: #f7f9fc;
+    color: #1f2937;
+}
+
+/* Hero */
+
+.hero {
+    min-height: 400px;
+    padding: 150px 20px 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(135deg, #eaf4ff, #f8fbff);
+}
+
+.heroContent {
+    max-width: 800px;
+}
+
+.smallTitle {
+    margin-bottom: 12px;
+    color: #2878c8;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    margin: 0 0 18px;
+    color: #172b4d;
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.heroContent > p:last-child {
+    max-width: 680px;
+    margin: auto;
+    color: #64748b;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* Blog */
+
+.blogSection {
+    padding: 80px 20px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.heading {
+    max-width: 700px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.heading p,
+.ctaContent > p {
+    margin-bottom: 10px;
+    color: #2878c8;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.heading h2 {
+    margin-bottom: 14px;
+    color: #172b4d;
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.heading span {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Article Cards */
+
+.articleGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.articleCard {
+    padding: 30px 27px;
+    background: #ffffff;
+    border: 1px solid #e5eaf0;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(31, 41, 55, 0.06);
+    transition: 0.25s ease;
+}
+
+.articleCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(31, 41, 55, 0.1);
+}
+
+.articleIcon {
+    width: 58px;
+    height: 58px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #eef6ff;
+    font-size: 27px;
+}
+
+.category {
+    margin-bottom: 10px;
+    color: #2878c8;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.articleCard h3 {
+    min-height: 55px;
+    margin-bottom: 13px;
+    color: #172b4d;
+    font-size: 21px;
+    line-height: 1.35;
+}
+
+.articleCard p {
+    min-height: 100px;
+    margin-bottom: 20px;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.readMore {
+    color: #2878c8;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.readMore:hover {
+    text-decoration: underline;
+}
+
+/* CTA */
+
+.cta {
+    padding: 80px 20px;
+    background: #172b4d;
+    text-align: center;
+}
+
+.ctaContent {
+    max-width: 750px;
+    margin: auto;
+}
+
+.ctaContent > p {
+    color: #8fc5f5;
+}
+
+.cta h2 {
+    margin-bottom: 30px;
+    color: #ffffff;
+    font-size: 35px;
+    line-height: 1.4;
+}
+
+.ctaButtons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.primaryButton,
+.secondaryButton {
+    display: inline-block;
+    padding: 13px 28px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.primaryButton {
+    background: #ffffff;
+    color: #172b4d;
+}
+
+.secondaryButton {
+    border: 1px solid #ffffff;
+    color: #ffffff;
+}
+
+.primaryButton:hover,
+.secondaryButton:hover {
+    transform: translateY(-2px);
+}
+
+/* Responsive */
+
+@media (max-width: 950px) {
+    .articleGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 650px) {
+    .articleGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 340px;
+        padding-top: 130px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .heroContent > p:last-child {
+        font-size: 16px;
+    }
+
+    .heading h2 {
+        font-size: 28px;
+    }
+
+    .cta h2 {
+        font-size: 28px;
+    }
+
+    .ctaButtons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .primaryButton,
+    .secondaryButton {
+        width: 200px;
+    }
+}
+

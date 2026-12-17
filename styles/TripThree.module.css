@@ -1,0 +1,824 @@
+.main_top_background {
+  background: url(../public/images/trip/trip_background.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative;
+  height: 110vh;
+  width: 100%;
+}
+
+.tripThree_logo_container {
+  position: absolute;
+  top: 80px;
+  left: 250px;
+  display: flex;
+}
+
+.tripThree_logo_1 {
+  width: 60px;
+  padding-top: 16px;
+  text-align: center;
+  height: 60px;
+  background: #ffffff;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  margin-top: -30px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+.tripThree_logo {
+  width: 60px;
+  padding-top: 17px;
+  padding-left: 20px;
+  height: 60px;
+  background: #ffffff;
+  border-radius: 50%;
+  margin-top: -30px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+.three_inputs_container {
+  padding: 17% 20% 0% 20%;
+}
+
+.trip_three_inputs {
+  margin-bottom: 40px;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 180%;
+  letter-spacing: 0.02em;
+  color: #ffffff;
+  width: 100%;
+  border: none;
+  outline: none;
+  height: 60px;
+  background: rgba(0, 0, 0, 0.37);
+  border-radius: 44px;
+  cursor: pointer;
+}
+
+.mobile_validation_error {
+  color: #d3080c;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  position: relative;
+  top: -40px;
+}
+
+.popup_content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: (-50%, -50%);
+}
+
+/* .trip_three_btn {
+  text-align: center;
+} */
+
+.modal {
+  font-size: 12px;
+}
+
+.header {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 2rem;
+  line-height: 180%;
+  letter-spacing: 0.02em;
+  color: rgba(18, 18, 18, 0.9);
+  text-align: center;
+}
+
+.content {
+  width: 100%;
+  padding: 10px 5px;
+}
+
+.actions {
+  width: 100%;
+  padding: 10px 5px;
+  margin: auto;
+  text-align: center;
+}
+
+.close {
+  cursor: pointer;
+  position: absolute;
+  display: block;
+  padding: 2px 5px;
+  line-height: 20px;
+  right: -10px;
+  top: -10px;
+  font-size: 24px;
+  background: #ffffff;
+  border-radius: 18px;
+  border: 1px solid #cfcece;
+}
+
+.popup_btn {
+  width: 200px;
+  height: 50px;
+  background: #00754a;
+  border-radius: 32px;
+  outline: none;
+  border: 0px;
+  font-size: 1rem;
+  color: #ffffff;
+}
+
+.popup_img11 {
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.popup_view_details {
+  justify-content: center;
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+/*trip details*/
+.happy_travel_main_div {
+  position: absolute;
+  top: 30%;
+  left: 10%;
+  transform: (-50%, -50%);
+}
+
+.happy_travel_p1 {
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 64px;
+  line-height: 145.5%;
+  letter-spacing: 0.02em;
+  color: #ffffff;
+}
+
+.happy_travel_p2 {
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 180%;
+  letter-spacing: 0.02em;
+  color: #ffffff;
+  margin-top: -15px;
+}
+
+#back_home_btn {
+  width: 25%;
+  height: 60px;
+  background: #ffffff;
+  border-radius: 32px;
+  color: #000000;
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 180%;
+  letter-spacing: 0.02em;
+  outline: none;
+  border: 0px;
+}
+
+.back_btn11 {
+  padding-left: 10px;
+}
+
+#main_card_div {
+  background: #ffffff;
+  border: 1px solid #9e9e9e;
+  border-radius: 11.403px;
+  width: 100%;
+}
+
+.trip_details_p {
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 180%;
+  letter-spacing: 0.02em;
+  color: #121212;
+}
+
+.hr_line {
+  border-bottom: 2px solid #00754a;
+  border-radius: 2px;
+}
+
+.trip_user_p {
+  padding: 25px;
+}
+
+.main_back_btn11 {
+  padding-top: 100px;
+}
+@media only screen and (max-width: 767px) {
+  .happy_travel_p1 {
+    font-size: 25px !important;
+  }
+
+  .happy_travel_p2 {
+    font-size: 12px !important;
+  }
+
+  .main_back_btn11 {
+    padding-top: 0px !important;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .content {
+    width: 100%;
+    padding: 10px 5px;
+  }
+
+  .actions {
+    width: 100%;
+    font-size: 40px !important;
+    text-align: center !important;
+  }
+
+  .trip_details_p {
+    font-size: 20px !important;
+  }
+
+  #back_to_home_row {
+    padding-top: 20px;
+  }
+  .popup_btn {
+    width: 120px !important;
+    font-size: 0.5rem;
+  }
+
+  .header {
+    font-size: 1.2rem;
+  }
+}
+
+@media only screen and (max-width: 1024px) {
+  .happy_travel_p1 {
+    font-size: 40px;
+  }
+  .happy_travling {
+    padding-left: 30px;
+  }
+  #back_to_home_row {
+    padding-right: 30px;
+  }
+}
+
+@media only screen and (max-width: 500px) {
+  .main_container {
+    background-size: cover;
+    background: url(../public/images/trip/Rectangle\ 4586.png) !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    height: 800px !important;
+    width: 100% !important;
+  }
+
+  #back_to_home_row {
+    padding-left: 0px !important;
+  }
+  #back_home_btn {
+    width: 100% !important;
+  }
+  .happy_travling {
+    padding-left: 0px !important;
+  }
+}
+
+.main_container {
+  background: url(../public/images/trip/trip_details_img.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 100vh;
+  width: 100%;
+}
+
+.happy_travling {
+  color: white;
+  padding-top: 100px;
+}
+
+.seema_renu {
+  padding: 50% 0% 0% 0%;
+  position: absolute;
+  transform: translate(15%, 30%);
+}
+
+.tripThree_line {
+  height: 1px;
+  border-top: 1px solid #ffffff;
+  border-width: 100% !important;
+  margin: 0px 5px;
+  top: 50%;
+  left: 45%;
+  transform: translate(-50%, -45%);
+  position: relative;
+}
+
+.trip_three_submit_btn {
+  margin-top: 19px;
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 180%;
+  letter-spacing: 0.02em;
+  color: #000000;
+  background-color: #ffffff;
+  border: none;
+  width: 100%;
+  height: 60px;
+  background: #ffffff;
+  border-radius: 32px;
+}
+
+.trip_three_submit_btn:disabled {
+  cursor: not-allowed;
+}
+
+#mobile_input::-webkit-input-placeholder {
+  color: #fff;
+}
+/* ============================= */
+/* TRIP DETAILS PAGE NEW DESIGN */
+/* ============================= */
+
+.trip_page {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f8fc;
+    min-height: 100vh;
+}
+
+/* =========================================
+   SMART TRAVELLER - TRIP DETAILS
+========================================= */
+
+.trip_page {
+    min-height: 100vh;
+    background: #f4f8fc;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.main_container {
+    height: 430px;
+    padding: 0;
+    background-image:
+        linear-gradient(
+            rgba(0, 55, 95, 0.22),
+            rgba(0, 35, 65, 0.22)
+        ),
+        url("/images/tripDetails/Background.jpg");
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+
+/* =========================================
+   LEFT HERO TEXT
+========================================= */
+
+.happy_travelling {
+    padding: 105px 20px 0 5px;
+}
+
+.happy_travelling h1 {
+    color: #ffffff;
+    font-size: 70px;
+    line-height: 1.02;
+    font-weight: 700;
+    letter-spacing: -2px;
+    margin: 0 0 25px;
+}
+
+.happy_travelling p {
+    color: #ffffff;
+    font-size: 21px;
+    font-weight: 500;
+    margin: 0;
+}
+
+
+/* =========================================
+   TRIP DETAIL CARD
+========================================= */
+
+.trip_detail_card {
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 20px;
+
+    padding: 20px 30px;
+
+    margin-top: 18px;
+
+    box-shadow:
+        0 12px 35px rgba(0, 0, 0, 0.16);
+
+    min-height: 365px;
+}
+
+.trip_heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.trip_heading span {
+    font-size: 26px;
+}
+
+.trip_heading h2 {
+    margin: 0;
+
+    color: #142d50;
+
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.detail_line {
+    height: 2px;
+    width: 100%;
+
+    background: #1c9b70;
+
+    margin: 15px 0 18px;
+}
+
+
+/* =========================================
+   DETAILS
+========================================= */
+
+.detail_row {
+    display: grid;
+
+    grid-template-columns: 40% 5% 55%;
+
+    align-items: center;
+
+    margin-bottom: 13px;
+}
+
+.detail_row strong {
+    color: #172f51;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    white-space: nowrap;
+}
+
+.detail_row span {
+    color: #172f51;
+
+    text-align: center;
+
+    font-size: 16px;
+}
+
+.detail_row p {
+    margin: 0;
+
+    color: #172f51;
+
+    font-size: 16px;
+
+    line-height: 1.3;
+}
+
+
+/* =========================================
+   ITINERARY AREA
+========================================= */
+
+.itinerary_section {
+    background: #f4f8fc;
+
+    padding: 24px 20px 60px;
+}
+
+.itinerary_container {
+    max-width: 1150px;
+
+    margin: 0 auto;
+
+    background: #ffffff;
+
+    border-radius: 20px;
+
+    padding: 25px 30px 35px;
+
+    box-shadow:
+        0 8px 30px rgba(25, 60, 100, 0.08);
+}
+
+
+/* =========================================
+   ITINERARY HEADING
+========================================= */
+
+.itinerary_heading {
+    text-align: center;
+
+    color: #17355c;
+
+    font-size: 31px;
+    font-weight: 700;
+
+    margin: 0 0 7px;
+}
+
+.itinerary_subheading {
+    text-align: center;
+
+    color: #60738d;
+
+    font-size: 16px;
+
+    margin: 0 0 24px;
+}
+
+
+/* =========================================
+   DAY CARDS
+========================================= */
+
+.day_card {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 25px;
+
+    padding: 14px 16px;
+
+    margin-bottom: 12px;
+
+    border-radius: 16px;
+
+    border: 1px solid #d7e6f6;
+
+    background: #f3f9ff;
+}
+
+.day_card:nth-child(odd) {
+    background: #f1fbf8;
+    border-color: #d0eee5;
+}
+
+
+/* =========================================
+   DAY BADGE
+========================================= */
+
+.day_badge {
+    min-width: 92px;
+
+    padding: 13px 10px;
+
+    border-radius: 35px;
+
+    background: #3789e8;
+
+    color: #ffffff;
+
+    text-align: center;
+
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.day_card:nth-child(odd) .day_badge {
+    background: #16ad7b;
+}
+
+
+/* =========================================
+   DAY CONTENT
+========================================= */
+
+.day_content {
+    flex: 1;
+}
+
+.day_content h3 {
+    margin: 2px 0 5px;
+
+    color: #17355c;
+
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.day_content ul {
+    margin: 0;
+
+    padding-left: 20px;
+}
+
+.day_content li {
+    color: #344b68;
+
+    font-size: 15.5px;
+
+    line-height: 1.5;
+
+    margin-bottom: 1px;
+}
+
+.day_content li::marker {
+    color: #3689e8;
+}
+
+
+/* =========================================
+   NO ITINERARY
+========================================= */
+
+.no_itinerary {
+    text-align: center;
+
+    padding: 30px;
+
+    color: #687a91;
+
+    font-size: 16px;
+}
+
+
+/* =========================================
+   BACK BUTTON
+========================================= */
+
+.back_button_container {
+    text-align: center;
+
+    margin-top: 25px;
+}
+
+.back_home_button {
+    border: none;
+
+    background: #153a66;
+
+    color: #ffffff;
+
+    padding: 11px 27px;
+
+    border-radius: 30px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.back_home_button:hover {
+    background: #205486;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 991px) {
+
+    .main_container {
+        height: auto;
+
+        padding: 35px 0 45px;
+    }
+
+    .happy_travelling {
+        padding: 30px 20px;
+
+        text-align: center;
+    }
+
+    .happy_travelling h1 {
+        font-size: 55px;
+    }
+
+    .trip_detail_card {
+        max-width: 700px;
+
+        margin: 0 auto;
+    }
+
+    .itinerary_container {
+        max-width: 95%;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 576px) {
+
+    .main_container {
+        padding: 25px 0 35px;
+    }
+
+    .happy_travelling {
+        padding: 20px 15px 30px;
+    }
+
+    .happy_travelling h1 {
+        font-size: 43px;
+
+        letter-spacing: -1px;
+    }
+
+    .happy_travelling p {
+        font-size: 17px;
+    }
+
+    .trip_detail_card {
+        padding: 20px 17px;
+
+        border-radius: 16px;
+    }
+
+    .trip_heading h2 {
+        font-size: 25px;
+    }
+
+    .detail_row {
+        grid-template-columns: 42% 5% 53%;
+
+        margin-bottom: 12px;
+    }
+
+    .detail_row strong,
+    .detail_row p,
+    .detail_row span {
+        font-size: 13px;
+    }
+
+    .itinerary_section {
+        padding: 20px 10px 45px;
+    }
+
+    .itinerary_container {
+        padding: 25px 14px 30px;
+
+        border-radius: 16px;
+    }
+
+    .itinerary_heading {
+        font-size: 24px;
+    }
+
+    .itinerary_subheading {
+        font-size: 14px;
+    }
+
+    .day_card {
+        flex-direction: column;
+
+        gap: 10px;
+
+        padding: 15px;
+    }
+
+    .day_badge {
+        min-width: 85px;
+    }
+
+    .day_content h3 {
+        font-size: 19px;
+    }
+
+    .day_content li {
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,144 @@
+
+.navbar {
+    background: rgba(255, 255, 255, 0.97);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 12px 0;
+    box-shadow: 0 3px 20px rgba(15, 55, 100, 0.08);
+    border-bottom: 1px solid rgba(30, 110, 210, 0.10);
+    z-index: 1000;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.brandName {
+    font-family: 'Poppins', sans-serif;
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: -0.4px;
+    color: #0756C9;
+    white-space: nowrap;
+    transition: color 0.3s ease;
+}
+
+.brand:hover .brandName {
+    color: #168BFF;
+}
+
+.navLinks {
+    align-items: center;
+    gap: 8px;
+}
+
+.navLink {
+    display: inline-block;
+    padding: 10px 13px;
+    color: #24364B;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: all 0.25s ease;
+}
+
+.navLink:hover {
+    color: #0756C9;
+    background: #EDF5FF;
+}
+
+.loginButton {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 9px 25px;
+    background: linear-gradient(135deg, #168BFF, #0756C9);
+    color: #FFFFFF;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    border: none;
+    border-radius: 25px;
+    box-shadow: 0 5px 14px rgba(7, 86, 201, 0.18);
+    transition: all 0.3s ease;
+}
+
+.loginButton:hover {
+    color: #FFFFFF;
+    background: linear-gradient(135deg, #0868D7, #03449F);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(7, 86, 201, 0.25);
+}
+
+.logoutButton {
+    margin-left: 8px;
+    padding: 9px 23px;
+    background: #EDF5FF;
+    color: #0756C9;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid #C9DFFF;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.logoutButton:hover {
+    background: #0756C9;
+    color: #FFFFFF;
+}
+
+.toggler {
+    border: 1px solid #D5E5FA;
+    border-radius: 8px;
+    padding: 7px 10px;
+    box-shadow: none !important;
+}
+
+.toggler:focus {
+    box-shadow: 0 0 0 3px rgba(22, 139, 255, 0.15) !important;
+}
+
+/* Tablet and mobile */
+@media only screen and (max-width: 991px) {
+    .navbar {
+        padding: 10px 0;
+    }
+
+    .brandName {
+        font-size: 18px;
+    }
+
+    .navLinks {
+        align-items: stretch;
+        gap: 4px;
+        padding-top: 15px;
+    }
+
+    .navLink {
+        display: block;
+        padding: 11px 14px;
+    }
+
+    .loginButton,
+    .logoutButton {
+        display: block;
+        width: 100%;
+        margin: 8px 0 4px;
+    }
+}
+
+@media only screen and (max-width: 400px) {
+    .brandName {
+        font-size: 16px;
+    }
+}
+

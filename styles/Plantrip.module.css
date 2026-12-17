@@ -1,0 +1,133 @@
+
+.home_PlanTrip {
+    background:
+        linear-gradient(
+            rgba(8, 35, 65, 0.38),
+            rgba(8, 35, 65, 0.48)
+        ),
+        url("../public/images/home/Rectangle4544.png");
+
+    height: 95vh;
+    position: relative;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.home_PlanTrip .home_bestTrip {
+    top: 50%;
+    transform: translateY(-50%);
+    position: relative;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.home_PlanTrip .home_bestTrip h1 {
+    font-family: 'Poppins', sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 50px;
+    line-height: 1.3;
+    text-align: center;
+    letter-spacing: 0.02em;
+    color: #FFFFFF;
+    padding: 0 15%;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.22);
+}
+
+.home_PlanTrip .home_bestTrip p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.8;
+    color: #FFFFFF;
+    max-width: 650px;
+    margin: 22px auto 0;
+    padding: 0 15px;
+}
+
+#home_planYourTrip {
+    display: inline-block;
+    background: linear-gradient(135deg, #168BFF, #0756C9);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 32px;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.8;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 0.02em;
+    color: #FFFFFF;
+    padding: 10px 50px;
+    text-decoration: none;
+    box-shadow: 0 8px 22px rgba(0, 83, 190, 0.25);
+    transition: all 0.3s ease;
+}
+
+#home_planYourTrip:hover {
+    background: linear-gradient(135deg, #0868D7, #03449F);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 26px rgba(0, 83, 190, 0.35);
+}
+
+.home_planButton {
+    text-align: center;
+    top: -25px;
+    position: relative;
+}
+
+/* Tablet screens */
+@media only screen and (max-width: 992px) {
+    .home_PlanTrip .home_bestTrip h1 {
+        font-size: 42px;
+        padding: 0 8%;
+    }
+}
+
+/* Mobile screens */
+@media only screen and (max-width: 768px) {
+    .home_PlanTrip {
+        height: 75vh;
+        min-height: 480px;
+    }
+
+    .home_PlanTrip .home_bestTrip h1 {
+        font-size: 35px;
+        line-height: 1.35;
+        padding: 0 5%;
+    }
+
+    .home_PlanTrip .home_bestTrip p {
+        font-size: 15px;
+        line-height: 1.7;
+        margin-top: 18px;
+    }
+
+    #home_planYourTrip {
+        font-size: 16px;
+        padding: 9px 35px;
+    }
+
+    .home_planButton {
+        top: -22px;
+    }
+}
+
+/* Small mobile screens */
+@media only screen and (max-width: 480px) {
+    .home_PlanTrip {
+        height: 68vh;
+        min-height: 430px;
+    }
+
+    .home_PlanTrip .home_bestTrip h1 {
+        font-size: 28px;
+        padding: 0 2%;
+    }
+
+    .home_PlanTrip .home_bestTrip p {
+        font-size: 14px;
+        padding: 0 5px;
+    }
+}
+
